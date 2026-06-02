@@ -1,0 +1,28 @@
+{
+  "name": "srilearnplaywright2xrepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nivassrig-testing/SriLearnPlaywright2xRepo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nivassrig-testing/SriLearnPlaywright2xRepo/issues"
+  },
+  "homepage": "https://github.com/nivassrig-testing/SriLearnPlaywright2xRepo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "typescript": "^6.0.3"
+  }
+}
